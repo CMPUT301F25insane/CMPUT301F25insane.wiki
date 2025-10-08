@@ -8,4 +8,9 @@ tparvez:
    What Are You Going To Do: Look over Project Part 2's github page
    What's Blocking You: Other course work and meeting time
 
+bmastel:
+   What have you done: reviewed the project 2 requirements
+   What are you going to do: review the project problem description
+   What's blocking you: getting started 
+
 
