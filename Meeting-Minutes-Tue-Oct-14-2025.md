@@ -11,3 +11,8 @@ bmastel:
 What have you done: Read over the work done during the group meeting
 What are you doing to do: Find out from my team what work I need to do
 What is blocking you: Getting started; having other work and studying to do
+
+tparvez:
+What have you done: Read the project description and requirements for part 2. Attended group meetings and figured out the next steps.
+What are you going to do: Use FIGMA to make UI diagram/mockup. Port over the google sheets backlog onto Github.
+What is blocking you: Other courses' work.
