@@ -6,3 +6,8 @@ rahman12:
 What have you done: Meet up with the team and we started project part 2.
 What are you going to do: Work on Figma for UI sequences and UI mockups.
 Whats Blocking you: How to do the UI mock drawings, other courses assignments and my part time job.
+
+bmastel:
+What have you done: Read over the work done during the group meeting
+What are you doing to do: Find out from my team what work I need to do
+What is blocking you: Getting started; having other work and studying to do
