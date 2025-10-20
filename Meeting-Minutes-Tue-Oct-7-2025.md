@@ -13,4 +13,9 @@ bmastel:
    What are you going to do: review the project problem description
    What's blocking you: getting started 
 
+mishlawi:
+   What have you done: basic git configs.
+   What are you going to do: review problem description.
+   What is blocking you: scheduling.
+
 
