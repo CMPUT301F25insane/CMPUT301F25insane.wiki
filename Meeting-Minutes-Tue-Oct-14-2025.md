@@ -16,3 +16,8 @@ tparvez:
 What have you done: Read the project description and requirements for part 2. Attended group meetings and figured out the next steps.
 What are you going to do: Use FIGMA to make UI diagram/mockup. Port over the google sheets backlog onto Github.
 What is blocking you: Other courses' work.
+
+mishlawi:
+what have you done: read over project requirements, attended group meetings.
+what are you going to do: create the UI mockup in figma, attempt to realize an initial version of the visual flow of the app.
+what is blocking you: schedule conflicts.
