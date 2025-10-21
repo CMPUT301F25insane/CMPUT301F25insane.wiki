@@ -11,3 +11,8 @@ rhussai1:
 What have you done: Finished project part 2 with the group and submitted it
 What are you going to do: Setup the firestore database and begin working on project part 3, particularly on the backend of the app
 What's blocking you: Time constraints with midterms
+
+mishlawi:
+What have you done: finished mock UI diagram, CRC cards
+What are you going to do: begin writing the fundamentals of the code base, particularly the bare-bones core functionality of the app.
+What is blocking you: other classes' obligations.
