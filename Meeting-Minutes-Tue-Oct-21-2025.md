@@ -1,7 +1,3 @@
-mishlawi:
-
-
-
 mutea: 
 what have you done: create product backlog and discussed it with the team
 What will you do: review part 3
