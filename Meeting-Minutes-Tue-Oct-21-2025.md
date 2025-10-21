@@ -16,4 +16,4 @@ What is blocking you: other classes' obligations.
 bmastel: \
 What have you done: Worked on project part 2, adding user stories to github \
 What are you going to do: Get started on project part 3 \
-What is blocking you: No codebase on github yet \
+What is blocking you: No codebase on github yet 
