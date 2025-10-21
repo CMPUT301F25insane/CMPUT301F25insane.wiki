@@ -17,3 +17,8 @@ bmastel: \
 What have you done: Worked on project part 2, adding user stories to github \
 What are you going to do: Get started on project part 3 \
 What is blocking you: No codebase on github yet 
+
+tparvez:
+What have you done: finished project part 2
+What are you goin to do: start the codebase
+What is blocking you: other classwork
