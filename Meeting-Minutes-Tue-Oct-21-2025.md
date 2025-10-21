@@ -6,3 +6,8 @@ mutea:
 what have you done: create product backlog and discussed it with the team
 What will you do: review part 3
 what is blocking you: Just need to finish 2 midterms on Friday and then I will see
+
+rhussai1: 
+What have you done: Finished project part 2 with the group and submitted it
+What are you going to do: Setup the firestore database and begin working on project part 3, particularly on the backend of the app
+What's blocking you: Time constraints with midterms
