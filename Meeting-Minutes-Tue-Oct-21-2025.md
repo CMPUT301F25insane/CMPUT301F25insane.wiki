@@ -12,3 +12,8 @@ mishlawi:
 What have you done: finished mock UI diagram, CRC cards
 What are you going to do: begin writing the fundamentals of the code base, particularly the bare-bones core functionality of the app.
 What is blocking you: other classes' obligations.
+
+bmastel: \
+What have you done: Worked on project part 2, adding user stories to github \
+What are you going to do: Get started on project part 3 \
+What is blocking you: No codebase on github yet \
