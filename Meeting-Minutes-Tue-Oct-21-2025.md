@@ -24,6 +24,6 @@ What are you goin to do: start the codebase
 What is blocking you: other classwork
 
 rahman12
-What have you done: finished project part 2
+What have you done: finished project part 2 and made the code folder for the codebase
 What are you goin to do: start the who does what and plan something with the codebase made today
 What is blocking you: two midterms and 4 or 5 assignments and other coursework
