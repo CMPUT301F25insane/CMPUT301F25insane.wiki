@@ -7,3 +7,8 @@ tparvez:
 * What have you done: I read over the current codebase and familiarized myself with what needs to be done.
 * What are you doing: I will do issue US 01.01.01 - Join the waiting list for a specific event
 * What is blocking you: I need to have users become a full fledged class with UID as their geolocation, and I need to get comfortable with Firestore DB <br><br>
+
+rhussai1:
+* What have you done: I created the database and began integrating database functionality in the app <br>
+* What are you doing: I will work on the functionality for creating new users and storing them along with their device IDs in firebase <br>
+* What is blocking you: The need for a proper initial UI to be built around the initial screen <br><br>
