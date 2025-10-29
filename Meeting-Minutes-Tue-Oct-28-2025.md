@@ -2,3 +2,8 @@ mishlawi:
 * What have you done: I create initial code for models and a test xml layout for the main interface, and set the project infrastructure (activities vs fragments) for the future of the project <br>
 * What are you doing: I am going to create the boilerplate code for the interface so the user can see events from the database and be able to interact with these objects (as dummy data) <br>
 * What is blocking you: Database is not yet set up for events, users, or the interaction between the two. <br><br>
+
+tparvez:
+* What have you done: I read over the current codebase and familiarized myself with what needs to be done.
+* What are you doing: I will do issue US 01.01.01 - Join the waiting list for a specific event
+* What is blocking you: I need to have users become a full fledged class with UID as their geolocation, and I need to get comfortable with Firestore DB <br><br>
