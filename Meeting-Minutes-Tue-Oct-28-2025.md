@@ -12,3 +12,9 @@ rhussai1:
 * What have you done: I created the database and began integrating database functionality in the app <br>
 * What are you doing: I will work on the functionality for creating new users and storing them along with their device IDs in firebase <br>
 * What is blocking you: The need for a proper initial UI to be built around the initial screen <br><br>
+
+rahman12:
+* What have you done: Assigned Myself on what what user stories to complete and familiarize<br>
+* What are you doing: I will work on the functionality for updating users and/or deleting storing them along with their device IDs in firebase. I will also start work on admin user stories<br>
+* What is blocking you: The need for a proper initial UI to be built around the initial screen. for admin user stories its mostly the UI and admin stories and how to let a user access this mode
+<br><br>
