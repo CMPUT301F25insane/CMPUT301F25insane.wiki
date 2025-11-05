@@ -1,4 +1,4 @@
-`mishlawi`:<br>What have you done:       I wrote backend code for displaying events to the screen, as well as the view model infrastructure.<br>What are you working on:       I am going to finish the main backend elements for the acceptance screen and event updating.<br>What's blocking you:       lack of xml files and test cases for proper testing of features.<br> 
+`mishlawi`:<br>What have you done:\tI wrote backend code for displaying events to the screen, as well as the view model infrastructure.<br>What are you working on:\tI am going to finish the main backend elements for the acceptance screen and event updating.<br>What's blocking you:\tlack of xml files and test cases for proper testing of features.<br> 
 
 
 'mutea'- What have I done? Worked on UML diagram and work test cases. What will you do? finish UML diagram and finish testcases based on what the user stories we have done. What is blocking you? N/A
