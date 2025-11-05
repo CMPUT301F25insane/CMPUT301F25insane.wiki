@@ -12,3 +12,8 @@
 - What have I done? - Worked on backend for database management and UI elements for the dashboard
 - What will you do? - Work on backend for various button pushes and event handling
 - What is blocking you? - Errors in current database handling for viewing events
+
+'bmastel'
+- What have I done? - Worked on uml and javadoc
+- What will you do? - Continue working on uml and javadoc
+- What is blocking you? - The completion of classes and functions
