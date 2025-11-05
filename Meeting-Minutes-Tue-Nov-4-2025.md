@@ -2,3 +2,8 @@
 
 
 'mutea'- What have I done? Worked on UML diagram and work test cases. What will you do? finish UML diagram and finish testcases based on what the user stories we have done. What is blocking you? N/A
+
+'rahman12'
+- What have I done? - Worked on UML diagram and java code for admin mode.
+- What will you do? finish the 4 UI and for the base screen and the screen for each database.
+- What is blocking you? not being able to test with the database for most of my functions
