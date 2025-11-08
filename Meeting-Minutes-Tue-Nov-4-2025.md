@@ -17,3 +17,8 @@
 - What have I done? - Worked on uml and javadoc
 - What will you do? - Continue working on uml and javadoc
 - What is blocking you? - The completion of classes and functions
+
+'tparvez'
+- What have I done? - Worked on front and back for user view of events
+- What will you do? - Continue on user view of events and QR codes
+- What is blocking you? Data base errors
