@@ -9,3 +9,9 @@
  - What have I done? - Finishing Project part 3 with group
  - What will you do? - Work on other user stories and improve the functionality of the update/delete user screen and admin mode
  - What is blocking you? - Finishing the demo for project part 3 and images database to be implemented
+
+'bmastel'
+
+ - What have I done? - Project Part 3 UML Diagram
+ - What will you do? - Work on implementing user stories 1.04.01 and 1.04.02
+ - What is blocking you? - Need a functionality that allows the app to send notifications to individual user devices 
