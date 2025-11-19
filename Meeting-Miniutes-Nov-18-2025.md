@@ -20,3 +20,8 @@
 - What have I done? - finished Project part 3 with group, wrote test cases and junit test cases for the project 
 - What will you do? - work on raising error when user enters incorrect input. Assit in notifications and other user stories 
 - What is blocking you? Need to wait for code for notifications to be done so I can assist in writing the opt out of notifications. also need more infor on this from the TA
+
+`tparvez`
+- What have I done? - finished project part 3: implemented qr code generation and we scanning, assisted with test cases, minor ui adjustments
+- What will you do? - add organizer ability to create an event poster, add user ability to upload a profile picture (back burner), assist with any other parts as required 
+- What is blocking you? - pictures have not yet been allowed in the database
