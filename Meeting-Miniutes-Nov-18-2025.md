@@ -1,7 +1,7 @@
 `rhussai1`
 
- - What have I done? - Worked to finish project part 3 with the group
- - What will you do? - Work on UI for the entire app, and improve everything UI wise
+ - What have I done? - Worked to finish project part 3 with the group, helped to fix UI for the initial version of the app. Worked on Javadocs for every function in backend, along with Abdul
+ - What will you do? - Work on UI for the entire app, and improve everything UI wise. Implement UI for the different screens and help to implement photos
  - What is blocking you? - Finishing the demo for project part 3
 
 `rahman12`
