@@ -15,3 +15,8 @@
  - What have I done? - Project Part 3 UML Diagram
  - What will you do? - Work on implementing user stories 1.04.01 and 1.04.02
  - What is blocking you? - Need a functionality that allows the app to send notifications to individual user devices 
+
+`mutea` 
+- What have I done? - finished Project part 3 with group, wrote test cases and junit test cases for the project 
+- What will you do? - work on raising error when user enters incorrect input. Assit in notifications and other user stories 
+- What is blocking you? Need to wait for code for notifications to be done so I can assist in writing the opt out of notifications. also need more infor on this from the TA
