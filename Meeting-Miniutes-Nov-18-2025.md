@@ -25,3 +25,9 @@
 - What have I done? - finished project part 3: implemented qr code generation and we scanning, assisted with test cases, minor ui adjustments
 - What will you do? - add organizer ability to create an event poster, add user ability to upload a profile picture (back burner), assist with any other parts as required 
 - What is blocking you? - pictures have not yet been allowed in the database
+
+<br>`mishlawi`
+
+ - What have I done? - implemented better db async logic, refactored admin, waitlist, main dashboard, and viewmodel functions. remodeled data transfer between fragments. wrote javadocs for events stuff, utils, users, events, etc. notification starter code.
+ - What will you do? - rework navigation to use backstack, viewing lists for selected, accepted, and final list. rework database functions to ensure async safety. writing tests for view events, organizer, user, admin views of events. 
+ - What is blocking you? - most screens related to these are yet to be made.
