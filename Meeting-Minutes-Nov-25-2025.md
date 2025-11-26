@@ -1,0 +1,4 @@
+`rhussai1`
+ - What have I done? - Worked extensively on UI, fixed numerous screens and created different XML files for various screens; fixed a couple of navigation issues with current UI screens and also fixed some minor backend issues.
+ - What will you do? - Continue working on UI. Finish the UI fully for the app by the end of the workweek and make sure everything is polished. If time permits, then I will go back and work on the backend for the duration of the project. Also finish the UI diagram in Figma
+ - What is blocking you? - Conflict with teammates' code. Some screens or backend code is altered so I have to wait for new code or change existing screens.
