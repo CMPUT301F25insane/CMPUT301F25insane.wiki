@@ -7,3 +7,8 @@
  - What have I done? - rewrote backend db code, wrote backend code for list views (waitlist, accepted, selected, cancelled), made registration deadline do something, rewrote delete user functions, added notification code handlers, services, and controllers to use.
  - What will I do? - working on organizer notifications and notifications in general, focused on backend and db. working on bug hunting, ensuring that db things are all properly hooked up with async listener callbacks. 
  - What is blocking me? - UI screens do not yet exist for the organizer notification screen, cancelled notifications, and admin log screens. Firebase still waiting for card validation (will take a few business days).
+
+`tparvez`
+- What have I done? - added photos for events
+- What will you do? - continue on the photos to have them communicate with the database.
+- What is blocking me? - need to upgrade firebase to allow cloud storage
