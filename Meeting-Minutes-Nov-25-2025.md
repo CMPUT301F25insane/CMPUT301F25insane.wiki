@@ -11,4 +11,9 @@
 `tparvez`
 - What have I done? - added photos for events
 - What will you do? - continue on the photos to have them communicate with the database.
-- What is blocking me? - need to upgrade firebase to allow cloud storage
+- What is blocking me? - need to upgrade firebase to allow cloud storage 
+
+`mutea`
+- What have I done? - Started working on list of cancelled User
+- What will you do? - Start working on tests to match our project
+- What is blocking me? - nav controller not set error
